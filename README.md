@@ -22,5 +22,5 @@ I believe in learning by doing and enjoy turning theoretical concepts into pract
 - Data-Driven Problem Solving
 
 ### 📫 Let's Connect!
-- LinkedIn:(https://www.linkedin.com/in/aaryamaghaia/)
+- LinkedIn:https://www.linkedin.com/in/aaryamaghaia/
 - Email: aaryamaghaia@gmail.com
