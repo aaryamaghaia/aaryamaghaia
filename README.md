@@ -1,41 +1,26 @@
-
-
-<!--
-**aaryamaghaia/aaryamaghaia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Hi, I'm Aarya! 👋
 
-### Aspiring AI/ML Engineer 
+### Aspiring AI/ML Engineer | Computer Engineering Graduate
 
-I'm an aspiring AI/ML Engineer passionate about technology, problem-solving, and exploring how artificial intelligence and machine learning can solve real-world problems.
+I'm passionate about technology, problem-solving, and exploring how Artificial Intelligence and Machine Learning can solve real-world problems.
 
-I'm building my foundation in **Python, SQL, and Machine Learning**while exploring data analysis, ML concepts, and AI technologies.
+I'm currently building my foundation in **Python, SQL, and Machine Learning**, while exploring data analysis, machine learning concepts, and AI technologies.
 
-I enjoy learning by doing and turning concepts into practical projects. I'm continuously working on improving my programming skills and expanding my knowledge of AI and Machine Learning.
+I believe in learning by doing and enjoy turning theoretical concepts into practical projects. I'm continuously developing my technical skills through hands-on practice and experimentation.
 
 ### 🌱 Currently Learning
-- Python programming
-- SQL and database management
-- Data analysis and manipulation
-- Machine Learning fundamentals
-- AI and emerging technologies
+- Python Programming
+- SQL & Database Management
+- Data Analysis & Manipulation
+- Machine Learning Fundamentals
+- Artificial Intelligence
 
-### 🎯 My Goals
-- Build practical AI/ML projects.
-- Develop strong programming and problem-solving skills.
-- Understand machine learning algorithms and their applications.
-- Grow into a skilled AI/ML Engineer.
+### 💡 Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Data-Driven Problem Solving
 
 ### 📫 Let's Connect!
-I'm always open to learning opportunities, collaboration, and connecting with people in the tech community.
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/aaryamaghaia/))
+- Email: aaryamaghaia@gmail.com
